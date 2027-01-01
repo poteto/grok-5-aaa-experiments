@@ -1,0 +1,27 @@
+export const TUNING = {
+  default: {
+    tau0: 3,
+    tau1: 0.6,
+    reach0: 0.4,
+    reach1: 6,
+    gain: 1,
+    weight: 1,
+    cost: [
+      [0, 0],
+      [0.5, 0.3],
+      [1, 0.8],
+    ],
+  },
+  poolMB: 64,
+  maxTris: 1.1e6,
+  freeTris: 0.8e6,
+  wideTris: 1.3e6,
+  wideTau: { s1: 1, s3: 1, s9: 1 },
+  lendMB: { s2: 28, s5: 28, s8: 28, free: 48 },
+  lendTau: { s2: 0.5, s5: 0.5, s8: 0.5, free: 0.25 },
+  matTau: { s5: 1.5 },
+  outer: { weight: 1.2, tau1: 0.8 },
+  room: { weight: 1, tau1: 0.8 },
+  near: { weight: 1.5 },
+  mat: { weight: 1.5 },
+};

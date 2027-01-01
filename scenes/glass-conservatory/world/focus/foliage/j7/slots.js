@@ -1,0 +1,13 @@
+import optics from './optics/index.js';
+import atlas from './atlas/index.js';
+import form from './form/index.js';
+import fine from './fine/index.js';
+import palm from './palm/index.js';
+import fern from './fern/index.js';
+import bloom from './bloom/index.js';
+import lily from './lily/index.js';
+import cover from './cover/index.js';
+import extra from './extra/index.js';
+export const SLOTS = { optics, atlas, form, fine, palm, fern, bloom, lily, cover, extra };
+import { install as hrFoliage, tools as hrTools } from './hrfol.js';
+hrFoliage(SLOTS, hrTools);

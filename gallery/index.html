@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <base href="/" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <title>Grok AAA Experiments</title>
+    <meta
+      name="description"
+      content="Ten 3D worlds rendered live in your browser, from a storm-battered lighthouse to a coral reef. Watch each scene play or take control of the camera."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="app/styles.css" />
+    <link rel="modulepreload" href="app/main.js" />
+    <script>
+      window.__catalog = fetch('catalog.json', { cache: 'no-cache' });
+      window.__catalog.catch(() => {});
+      if (/^\/scene\//.test(location.pathname)) {
+        document.documentElement.classList.add('deep-link');
+        document.head.append(
+          Object.assign(document.createElement('link'), { rel: 'modulepreload', href: 'app/viewer.js' }),
+        );
+      }
+    </script>
+  </head>
+  <body>
+    <div id="home" class="home"></div>
+    <div id="viewer" class="viewer" hidden></div>
+    <noscript><p class="fatal">This gallery needs JavaScript to run the scenes.</p></noscript>
+    <script type="module" src="app/main.js"></script>
+  </body>
+</html>

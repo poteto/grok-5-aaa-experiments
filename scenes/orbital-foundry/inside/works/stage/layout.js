@@ -1,0 +1,53 @@
+const RAD = Math.PI / 180;
+export const az = (deg, r, y) => [r * Math.sin(deg * RAD), y, r * Math.cos(deg * RAD)];
+export const L = {
+  version: 3,
+  shots: { wide: 4, work: 5, work2: 5 },
+  ship: { r: 4.5, base: -31, shoulder: 7.4, tip: 21, ring: 1.83 },
+  bay: { r: 4.3, y0: 0, y1: 9.0, stowage: 3.4 },
+  door: { az: 0, half: 30, y0: 0.6, y1: 5.2 },
+  sun: [-0.45, -0.35, 0.82],
+  hatch: { at: [1.9, 9.0, -1.2], normal: [0, -1, 0], r: 0.6 },
+  sat: {
+    size: [0.6, 0.7, 0.6],
+    mass: 70,
+    handle: [0.36, 0.18, 0],
+    handleAxis: [0, 0, 1],
+    handleLen: 0.16,
+    handleR: 0.016,
+    tether: [0, -0.2, 0.31],
+    envelope: [0.4, 0.45, 0.36],
+  },
+  berth: {
+    at: az(85, 3.6, 5.6),
+    out: az(265, 1, 0),
+    cavity: [0.55, 0.58, 0.5],
+    hold: { at: az(73, 3.3, 5.7), dir: [0, 1, 0], len: 0.4 },
+  },
+  rail: { a: az(104, 3.3, 8.0), b: az(104, 3.3, 4.4), r: 0.018 },
+  pad: { at: az(90, 3.2, 6.6), normal: [-0.56, -0.72, 0.41] },
+  deployer: {
+    seat: [-0.5, 2.0, 2.05],
+    axis: [0, 0.7071, 0.7071],
+    quat: [0.3827, 0, 0, 0.9239],
+    travel: 1.4,
+    rails: { x: [-1.2, 0.2], y: 1.3, z0: 0.6, z1: 4.3 },
+    lever: [-1.05, 1.95, 2.45],
+    leverEnd: [-1.05, 1.83, 2.3],
+    leverAxis: [1, 0, 0],
+  },
+  feet: { at: [-1.75, 1.2, 1.9], up: [0.45, 0.89, 0] },
+  hold: { at: [0.55, 2.6, 2.9], dir: [0, 0, 1], len: 1.0 },
+  umbilical: { a: az(55, 3.4, 4.6), b: [-2.4, 0.8, 0.9], len: 4.2 },
+  clear: [
+    { a: [1.9, 8.4, -1.2], b: az(88, 2.6, 5.8), r: 0.9 },
+    { a: az(88, 2.6, 5.8), b: [0.3, 3.0, 2.0], r: 1.1 },
+    { a: [-1.4, 1.6, 1.9], b: [-0.9, 3.4, 2.0], r: 1.0 },
+    { a: [-0.5, 2.3, 2.5], b: [-0.5, 2.3, 5.5], r: 0.9 },
+  ],
+  cams: {
+    wide: { position: [24, 20, 18], target: [0, -3, 0], up: [-0.55, 0.25, 0.8], fov: 52 },
+    work: { position: [-2.0, 5.6, -2.4], target: [0.7, 3.75, 1.3], up: [0, 1, 0.25], fov: 58 },
+    work2: { position: [1.9, 3.6, 0.2], target: [-0.6, 2.3, 2.4], up: [0, 1, 0], fov: 50 },
+  },
+};

@@ -1,0 +1,14 @@
+# Data files and code whose exact text an engine depends on.
+warm/
+media/
+scenes/**/*.json
+scenes/**/*.html
+package-lock.json
+*.md
+scenes/fox-first-light/engine/zstd.js
+scenes/neon-night-market/parts/dense/plan.js
+scenes/storm-lighthouse/src/engine/zstd.js
+scenes/watchmaker/fast/modules/fast/compile-plan.js
+scenes/watchmaker/fast/modules/fast/distill-shaders.js
+scenes/watchmaker/fast/modules/perf/compile/programs.js
+scenes/watchmaker/fast/zstd.js

@@ -1,0 +1,112 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [],
+  "categories": { "correctness": "error" },
+  "env": { "builtin": true, "browser": true, "worker": true, "es2024": true },
+  "ignorePatterns": [
+    "scenes/fox-first-light/engine/zstd.js",
+    "scenes/storm-lighthouse/src/engine/zstd.js",
+    "scenes/watchmaker/fast/zstd.js"
+  ],
+  "rules": {
+    "no-unused-vars": ["error", { "args": "none", "caughtErrors": "none", "ignoreRestSiblings": true }],
+    "no-unused-expressions": ["error", { "allowShortCircuit": true, "allowTernary": true }],
+    "no-cond-assign": ["error", "except-parens"],
+    "no-undef": "error",
+    "no-redeclare": "error",
+    "no-fallthrough": "error",
+    "no-unexpected-multiline": "error",
+    "no-new-wrappers": "error",
+    "no-extra-bind": "error",
+    "no-extra-label": "error",
+    "no-label-var": "error",
+    "no-extend-native": "error",
+    "no-constructor-return": "error",
+    "no-unreachable-loop": "error",
+    "array-callback-return": "error",
+    "no-script-url": "error"
+  },
+  "overrides": [
+    {
+      "files": ["scenes/**"],
+      "rules": {
+        "no-unused-vars": "off",
+        "no-unused-expressions": "off",
+        "no-useless-escape": "off",
+        "no-extra-boolean-cast": "off",
+        "no-control-regex": "off",
+        "no-func-assign": "off"
+      }
+    },
+    { "files": ["server.mjs"], "env": { "node": true } },
+    {
+      "files": ["scenes/orbital-foundry/inside/lib/texkit_in.js", "scenes/orbital-foundry/lib/texkit_in.js"],
+      "rules": { "array-callback-return": "off" }
+    },
+    {
+      "files": [
+        "scenes/orbital-foundry/inside/works/crew/soft/l2-paygeo-kit.js",
+        "scenes/orbital-foundry/outside/kits/lod-hard/x13dhard-tool.js",
+        "scenes/orbital-foundry/outside/ship/x13dhard-ship.js"
+      ],
+      "rules": { "constructor-super": "off" }
+    },
+    {
+      "files": [
+        "scenes/iron-horse-pass/parts/train/haul/core/surf.js",
+        "scenes/orbital-foundry/outside/ship/x13dhard-ship.js"
+      ],
+      "rules": { "no-cond-assign": "off" }
+    },
+    {
+      "files": ["scenes/iron-horse-pass/core/eng/brisk-land.js", "scenes/orbital-foundry/lib/close_split.js"],
+      "rules": { "no-constant-binary-expression": "off" }
+    },
+    {
+      "files": [
+        "scenes/iron-horse-pass/core/eng/brisk-land.js",
+        "scenes/iron-horse-pass/parts/terrain/gen.js",
+        "scenes/iron-horse-pass/parts/terrain/range/gen.js",
+        "scenes/orbital-foundry/inside/models/yard-truss.js",
+        "scenes/orbital-foundry/models/yard-truss.js"
+      ],
+      "rules": { "no-constant-condition": "off" }
+    },
+    {
+      "files": ["scenes/orbital-foundry/inside/models/foundry-kit.js", "scenes/orbital-foundry/models/foundry-kit.js"],
+      "rules": { "no-constructor-return": "off" }
+    },
+    { "files": ["scenes/orbital-foundry/inside/works/crew/gear/geo.js"], "rules": { "no-dupe-keys": "off" } },
+    {
+      "files": ["scenes/vaderskar/engine/load/pool.js", "scenes/vaderskar/engine/load/worker.js"],
+      "rules": { "no-eval": "off" }
+    },
+    {
+      "files": [
+        "scenes/orbital-foundry/outside/gear/astro-b.js",
+        "scenes/orbital-foundry/outside/kits/lod-suit/legs.js"
+      ],
+      "rules": { "no-setter-return": "off" }
+    },
+    {
+      "files": [
+        "scenes/manta-reef/modules/f8-surge/index.js",
+        "scenes/orbital-foundry/inside/works/stage/far/earth.js",
+        "scenes/orbital-foundry/lib/l1glove.js",
+        "scenes/orbital-foundry/outside/astro/holdstore.js",
+        "scenes/orbital-foundry/outside/hands/baked.js",
+        "scenes/orbital-foundry/outside/hands/x13clip-hands-fits.js",
+        "scenes/orbital-foundry/outside/soft/stored.js"
+      ],
+      "rules": { "no-undef": "off" }
+    },
+    {
+      "files": [
+        "scenes/iron-horse-pass/parts/terrain/flint/talus/stone.js",
+        "scenes/orbital-foundry/inside/join-fast/motion/motion.js"
+      ],
+      "rules": { "no-unreachable": "off" }
+    },
+    { "files": ["scenes/orbital-foundry/lib/fit-twin-4.js"], "rules": { "no-useless-rename": "off" } }
+  ]
+}

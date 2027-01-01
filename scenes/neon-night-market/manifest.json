@@ -1,0 +1,17 @@
+{
+ "slug": "neon-night-market",
+ "name": "Neon Night Market",
+ "duration": 15,
+ "api": "webgpu",
+ "fovUnit": "rad",
+ "interactions": [
+  {
+   "t": 4.47,
+   "span": 1.03,
+   "x": 0.527,
+   "y": 0.546,
+   "size": 0.6,
+   "kind": "steam"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "watchmaker",
+ "name": "The Watchmaker",
+ "api": "webgl2",
+ "duration": 24.3,
+ "fovUnit": "deg",
+ "shots": [
+  {
+   "id": "s1",
+   "name": "Late sun in the workshop",
+   "start": 0,
+   "end": 2.7,
+   "subject": "wide"
+  },
+  {
+   "id": "s2",
+   "name": "Above the workbench",
+   "start": 2.7,
+   "end": 5.5,
+   "subject": "near"
+  },
+  {
+   "id": "s3",
+   "name": "Across the bench",
+   "start": 5.5,
+   "end": 8.1,
+   "subject": "medium"
+  },
+  {
+   "id": "s4",
+   "name": "Over the gear train",
+   "start": 8.1,
+   "end": 10.6,
+   "subject": "macro"
+  },
+  {
+   "id": "s5",
+   "name": "The holder on the mat",
+   "start": 10.6,
+   "end": 13.7,
+   "subject": "near"
+  },
+  {
+   "id": "s6",
+   "name": "The balance in place",
+   "start": 13.7,
+   "end": 16.3,
+   "subject": "macro"
+  },
+  {
+   "id": "s7",
+   "name": "The watch runs",
+   "start": 16.3,
+   "end": 19.3,
+   "subject": "macro"
+  },
+  {
+   "id": "s8",
+   "name": "Tools at rest",
+   "start": 19.3,
+   "end": 21.5,
+   "subject": "near"
+  },
+  {
+   "id": "s9",
+   "name": "The workshop in late sun",
+   "start": 21.5,
+   "end": 24.3,
+   "subject": "wide"
+  }
+ ],
+ "slowMotion": [
+  [
+   16.3,
+   18.9,
+   0.2
+  ],
+  [
+   18.9,
+   19.3,
+   0.6
+  ]
+ ]
+}

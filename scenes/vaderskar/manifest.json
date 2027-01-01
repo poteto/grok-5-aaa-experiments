@@ -1,0 +1,64 @@
+{
+ "slug": "vaderskar",
+ "name": "Väderskär",
+ "duration": 34,
+ "api": "webgpu",
+ "fovUnit": "deg",
+ "maxPixels": 2073600,
+ "cuts": [
+  5,
+  9.5,
+  14,
+  18.5,
+  23.5,
+  28.5
+ ],
+ "timeline": {
+  "cuts": [
+   5,
+   9.5,
+   14,
+   18.5,
+   23.5,
+   28.5
+  ],
+  "loop": true,
+  "shots": [
+   {
+    "name": "water",
+    "start": 0,
+    "end": 5
+   },
+   {
+    "name": "shore",
+    "start": 5,
+    "end": 9.5
+   },
+   {
+    "name": "harbour",
+    "start": 9.5,
+    "end": 14
+   },
+   {
+    "name": "meadow",
+    "start": 14,
+    "end": 18.5
+   },
+   {
+    "name": "chapel",
+    "start": 18.5,
+    "end": 23.5
+   },
+   {
+    "name": "interior",
+    "start": 23.5,
+    "end": 28.5
+   },
+   {
+    "name": "island",
+    "start": 28.5,
+    "end": 34
+   }
+  ]
+ }
+}

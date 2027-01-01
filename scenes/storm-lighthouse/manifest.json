@@ -1,0 +1,22 @@
+{
+ "slug": "storm-lighthouse",
+ "name": "Storm Lighthouse",
+ "duration": 18.4,
+ "api": "webgpu",
+ "entry": "scene.js",
+ "fovUnit": "rad",
+ "cuts": [
+  7,
+  11.4
+ ],
+ "ending": "cut",
+ "focus": [
+  0,
+  28,
+  0
+ ],
+ "extent": 90,
+ "seaLevel": 0,
+ "viewDistance": 135,
+ "viewFovY": 0.85
+}

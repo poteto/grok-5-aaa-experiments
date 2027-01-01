@@ -1,0 +1,7 @@
+{
+ "slug": "caldera-wyrm",
+ "name": "Caldera Wyrm",
+ "duration": 30,
+ "api": "webgpu",
+ "fovUnit": "deg"
+}

@@ -1,0 +1,9 @@
+export const MW = 192,
+  MK = 16,
+  MH = 96,
+  MSPAN = 6,
+  MLOOP = 12,
+  BLOOP = 12,
+  PSPAN = 4,
+  LLOOP = 4,
+  LROWS = 16;

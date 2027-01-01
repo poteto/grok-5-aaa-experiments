@@ -1,0 +1,7 @@
+{
+ "slug": "iron-horse-pass",
+ "name": "Iron Horse Pass",
+ "duration": 35,
+ "api": "webgpu",
+ "fovUnit": "deg"
+}

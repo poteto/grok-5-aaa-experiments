@@ -1,0 +1,15 @@
+export const KNOBS = {
+  soft: 1,
+  post: 1,
+  leg: 0.9,
+  hostVar: 1,
+  sunGain: 0.8,
+  sunSat: 1.08,
+  sunRel: 0.5,
+  warm: 1,
+  fillRel: 0.12,
+  legForm: 0.75,
+  fillGain: 1,
+  sunKnee: 0.85,
+  legWarm: 0.9,
+};

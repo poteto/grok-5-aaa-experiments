@@ -1,0 +1,7 @@
+{
+ "slug": "glass-conservatory",
+ "name": "Glass Conservatory",
+ "duration": 24.8,
+ "api": "webgpu",
+ "fovUnit": "rad"
+}

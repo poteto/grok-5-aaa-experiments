@@ -1,0 +1,32 @@
+export function preload() {
+  for (const f of [
+    () => import('../film/light/sky.js'),
+    () => import('../world/camera.js'),
+    () => import('../film/light/cascades.js'),
+    () => import('../modules/registry.js'),
+    () => import('../film/light/ao.js'),
+    () => import('../film/light/air.js'),
+    () => import('../film/light/post.js'),
+    () => import('../film/light/bake.js'),
+    () => import('../film/light/hunt.js'),
+    () => import('../engine/gpu.js'),
+    () => import('../modules/physics/provider.js'),
+    () => import('../modules/creature/host.js'),
+    () => import('../modules/creature/lead-wrap.js'),
+    () => import('../modules/performance/early.js'),
+    () => import('../modules/performance/shadowcache.js'),
+    () => import('../modules/fx/noise.js'),
+    () => import('../modules/fx/cloud.js'),
+    () => import('../modules/fx/ambient.js'),
+    () => import('../modules/terrain/detail.js'),
+    () => import('../modules/animation/vole_wrap.js'),
+    () => import('../modules/animation/keyed.js'),
+    () => import('../modules/lighting/form.js'),
+    () => import('../modules/engine/rig.js'),
+    () => import('../modules/snow/index.js'),
+    () => import('../modules/snowair/index.js'),
+    () => import('../modules/fx/index.js'),
+    () => import('../world/camera_cover.js'),
+  ])
+    f().catch(() => {});
+}

@@ -1,0 +1,7 @@
+{
+ "slug": "fox-first-light",
+ "name": "Fox at First Light",
+ "duration": 16.9,
+ "api": "webgpu",
+ "fovUnit": "deg"
+}

@@ -1,0 +1,15 @@
+import light from './light/index.js';
+import extra from './extra/index.js';
+import water from './water/index.js';
+import outside from './outside/index.js';
+import dress from './dress/index.js';
+import bloom from './bloom/index.js';
+import beds from './beds/index.js';
+import more from './more/index.js';
+import plant from './plant/index.js';
+import lily from './lily/index.js';
+import surface from './surface/index.js';
+import air from './air/index.js';
+import form from './form/index.js';
+import spare from './spare/index.js';
+export const SLOTS = { light, extra, water, outside, dress, bloom, beds, more, plant, lily, surface, air, form, spare };

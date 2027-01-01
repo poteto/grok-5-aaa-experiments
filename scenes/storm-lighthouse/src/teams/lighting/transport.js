@@ -1,0 +1,31 @@
+export const TRANSPORT_KNOBS = {
+  sparseWindows: 1,
+  windowsLit: 0.7,
+  windowVary: 1,
+  windowDaylight: 1,
+  lantern: 1,
+  lanternHold: 0,
+  dynContact: 0.8,
+  dynContactAuto: 0,
+  autoRebake: 0,
+  staging: 1,
+  fillNeutral: 0.5,
+  frontShape: 0,
+  frontRake: 1,
+  sideModel: 1.0,
+  glowCrop: 1,
+  shadeLazy: 1,
+  reflLite: 1,
+  reflMirrorOnly: 1,
+  lightsLite: 1,
+  gatherCheap: 0,
+  denoiseLite: 0,
+  visAoReuse: 1,
+  visShadowLite: 1,
+};
+export const MAXW = 32,
+  MAXO = 16;
+
+export const F_WIN = 4,
+  F_OCC = F_WIN + MAXW * 3,
+  FIELD_VECS = F_OCC + MAXO * 3;

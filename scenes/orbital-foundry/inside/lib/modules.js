@@ -1,0 +1,27 @@
+//
+const T = {
+  'adopted/index.js': () => import('../adopted/index.js'),
+  'lib/adopt.js': () => import('./adopt.js'),
+  'animation/animation.js': () => import('../animation/animation.js'),
+  'classic/fx-host.js': () => import('../classic/fx-host.js'),
+  'classic/sky.js': () => import('../classic/sky.js'),
+  'direction/camera.js': () => import('../direction/camera.js'),
+  'direction/plan.js': () => import('../direction/plan.js'),
+  'fx/fx.js': () => import('../fx/fx.js'),
+  'lib/light_classic.js': () => import('../lib/light_classic.js'),
+  'lib/mat_simple.js': () => import('../lib/mat_simple.js'),
+  'lib/matwrap.js': () => import('../lib/matwrap.js'),
+  'lib/mesh.js': () => import('../lib/mesh.js'),
+  'lib/relief.js': () => import('../lib/relief.js'),
+  'lib/takes.js': () => import('../lib/takes.js'),
+  'lighting/lighting.js': () => import('../lighting/lighting.js'),
+  'materials/materials.js': () => import('../materials/materials.js'),
+  'models/models.js': () => import('../models/models.js'),
+  'perf/perf.js': () => import('../perf/perf.js'),
+  'physics/physics.js': () => import('../physics/physics.js'),
+  'physics/takes.js': () => import('../physics/takes.js'),
+  'sky/module.js': () => import('../sky/module.js'),
+  'world/standins.js': () => import('../world/standins.js'),
+  'world/assembly.js': () => import('../world/assembly.js'),
+};
+export const load = (p) => T[p]();

@@ -1,0 +1,15 @@
+{
+ "slug": "manta-reef",
+ "name": "Manta Reef",
+ "duration": 36,
+ "api": "webgpu",
+ "fovUnit": "deg",
+ "timeline": {
+  "cuts": [
+   9,
+   17.5,
+   27
+  ],
+  "loop": false
+ }
+}

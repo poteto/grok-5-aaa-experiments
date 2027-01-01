@@ -1,0 +1,118 @@
+import { DETAIL, DETAIL_KEYS } from './detail-hide.js';
+export const LOOK = {
+  ...DETAIL.live,
+  mantle: 0.7,
+  mottle: 0.8,
+  wear: 0.5,
+  scatter: 0.3,
+  bunch: 1,
+  albedo: 0.9,
+  saturation: 1.04,
+  bellyContrast: 0.92,
+  normal: 1.15,
+  roughBias: -0.06,
+  microShadow: 1,
+  specular: 1.0,
+  dorsalSpecular: 1.0,
+  armGloss: 1,
+  coat: 0.7,
+  sheen: 0.45,
+  sunTrim: 0.85,
+  dorsalSun: 0.86,
+  saddles: 0.9,
+  shadeFill: 1.3,
+  underFill: 1,
+  bounce: 0.6,
+  shadeRelief: 1.25,
+  dust: 0.4,
+  glint: 0.4,
+  headGain: 1.02,
+  form: 1.2,
+  roll: 0.165,
+  extK: 0.8,
+  kerK: 1.58,
+  kerGloss: 1.3,
+  sep: 0.8,
+  hind: 0.95,
+  crisp: 0.55,
+  huev: 0.6,
+  dorsalColor: [0.075, 0.064, 0.046],
+  dorsalTint: [1.03, 1, 0.95],
+  dorsalGain: 1,
+  flankColor: [0.165, 0.136, 0.094],
+  flankTint: [1.03, 1, 0.95],
+  flankGain: 1.0,
+  ventralColor: [0.225, 0.188, 0.135],
+  ventralTint: [1.02, 1, 0.96],
+  ventralGain: 1.0,
+  rustColor: [0.122, 0.095, 0.07],
+  rustTint: [1, 1, 1],
+  rustGain: 1,
+  keratinColor: [0.042, 0.036, 0.029],
+  keratinTint: [1, 1, 1],
+  keratinGain: 1,
+  tipColor: [0.13, 0.11, 0.088],
+  tipTint: [1, 1, 1],
+  tipGain: 1,
+  dorsalCover: 0.1,
+  ash: 0.3,
+  pattern: 1.15,
+  formBake: 1.2,
+};
+const LIVE = [
+  'albedo',
+  'saturation',
+  'normal',
+  'roughBias',
+  'microShadow',
+  'specular',
+  'sheen',
+  'sunTrim',
+  'shadeRelief',
+  'debug',
+  'bellyContrast',
+  'dorsalSpecular',
+  'dorsalSun',
+  'shadeFill',
+  'dorsalCover',
+  'saddles',
+  'bounce',
+  'underFill',
+  'form',
+  'headGain',
+  'dust',
+  'glint',
+  'mantle',
+  'mottle',
+  'wear',
+  'bunch',
+  'scatter',
+  'roll',
+  'huev',
+  'extK',
+  'kerK',
+  'kerGloss',
+  'coat',
+  'armGloss',
+  'sep',
+  'hind',
+  'crisp',
+  ...DETAIL_KEYS,
+];
+const REG = ['dorsal', 'flank', 'ventral', 'rust', 'keratin', 'tip'];
+const SLOTS = Math.ceil(LIVE.length / 4);
+export function lookData(o = {}) {
+  const get = (k) => o[k] ?? LOOK[k] ?? 0;
+  const d = new Float32Array((SLOTS + REG.length) * 4);
+  LIVE.forEach((k, i) => (d[i] = get(k)));
+  REG.forEach((r, i) => {
+    for (let c = 0; c < 3; c++) d[(SLOTS + i) * 4 + c] = get(r + 'Color')[c] * get(r + 'Tint')[c] * get(r + 'Gain');
+  });
+  return d;
+}
+export const lookWgsl =
+  `@in uniform c_look: array<vec4f, ${SLOTS + REG.length}>;\n` +
+  LIVE.map((k, i) => `fn lk_${k}() -> f32 { return c_look[${i >> 2}][${i & 3}]; }`).join('\n') +
+  '\n' +
+  REG.map((r, i) => `fn lk_${r}() -> vec3f { return c_look[${SLOTS + i}].rgb; }`).join('\n') +
+  '\n';
